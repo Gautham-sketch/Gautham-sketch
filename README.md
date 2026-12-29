@@ -30,6 +30,10 @@ Computer Science and Engineering student at **Amrita Vishwa Vidyapeetham, Amrita
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
+### Operating Systems
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+
 ### Areas of Interest
 Digital Forensics · Cybersecurity · CTF Challenges · Game Development · App Development
 
