@@ -16,14 +16,6 @@ Computer Science and Engineering student at **Amrita Vishwa Vidyapeetham, Amrita
 
 ---
 
-## GitHub Dashboard
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gautham-sketch&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
-</p>
-
----
-
 ## Technical Skills
 
 ### Programming Languages
