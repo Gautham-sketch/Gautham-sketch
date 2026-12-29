@@ -60,5 +60,5 @@ Digital Forensics · Cybersecurity · CTF Challenges · Game Development · App 
 ---
 
 <p align="center">
-  <em>Building games, apps, and security skills — one project at a time.</em>
+  <em>Looking for digital crumbs......</em>
 </p>
